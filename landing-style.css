@@ -1,0 +1,32 @@
+:root {
+    --primary-orange: #FFA500;
+    --dark-grey: #333333;
+}
+
+.text-orange {
+    color: var(--primary-orange) !important;
+}
+
+.bg-orange {
+    background-color: var(--primary-orange) !important;
+}
+
+.btn-orange {
+    background-color: var(--primary-orange);
+    border-color: var(--primary-orange);
+    font-weight: 600;
+}
+
+.btn-orange:hover {
+    background-color: #e55a2b;
+    border-color: #e55a2b;
+    color: white;
+}
+
+.min-vh-75 {
+    min-height: 75vh;
+}
+
+.navbar-brand {
+    font-size: 1.5rem;
+}

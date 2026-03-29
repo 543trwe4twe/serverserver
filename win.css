@@ -1,0 +1,47 @@
+
+body {
+    background-color: #e9ecef;
+    font-family: Arial, sans-serif;
+    padding-top: 50px;
+}
+
+.main-card {
+    background-color: white;
+    padding: 40px;
+    border-radius: 20px;
+    border: 2px solid #ddd; 
+}
+
+
+.yellow-text {
+    color: #ffc107; 
+    font-weight: bold;
+}
+
+
+.grey-text {
+    color: #6c757d;
+}
+.score-box {
+    margin: 30px 0;
+    padding: 20px;
+    background-color: #f8f9fa;
+    border-radius: 10px;
+}
+
+#total-points {
+    font-size: 50px;
+    color: #333;
+}
+
+
+.my-btn {
+    background-color: #ffc107;
+    color: white;
+    font-weight: bold;
+    padding: 10px 30px;
+    border-radius: 10px;
+    text-decoration: none;
+    display: inline-block;
+}
+

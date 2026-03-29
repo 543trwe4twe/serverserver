@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Top 10 Players</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="profile-card">
+
+<h1 class="player-name">Top 10 Players</h1>
+
+<div class="questions-section">
+
+<h2 class="questions-title">Leaderboard</h2>
+
+<!-- Главное меню переключения -->
+<div class="switch-container">
+  <div class="switch">
+    <div class="switch-slider" id="switchSlider"></div>
+    <button class="switch-btn active" onclick="showWins(0)">Wins</button>
+    <button class="switch-btn" onclick="showQuestions(1)">Questions</button>
+    <button class="switch-btn" onclick="showHours(2)">Hours</button>
+  </div>
+</div>
+
+<table class="leaderboard">
+<tr>
+<th>Rank</th>
+<th>Player</th>
+<th id="statTitle">Wins</th>
+</tr>
+
+<tr><td>1</td><td>PlayerOne</td><td class="score" id="p1">542</td></tr>
+<tr><td>2</td><td>DarkKnight</td><td class="score" id="p2">498</td></tr>
+<tr><td>3</td><td>ShadowPro</td><td class="score" id="p3">470</td></tr>
+<tr><td>4</td><td>Legend27</td><td class="score" id="p4">430</td></tr>
+<tr><td>5</td><td>FireStorm</td><td class="score" id="p5">415</td></tr>
+<tr><td>6</td><td>IceDragon</td><td class="score" id="p6">390</td></tr>
+<tr><td>7</td><td>SniperX</td><td class="score" id="p7">372</td></tr>
+<tr><td>8</td><td>GhostPlayer</td><td class="score" id="p8">360</td></tr>
+<tr><td>9</td><td>AlphaWolf</td><td class="score" id="p9">344</td></tr>
+<tr><td>10</td><td>NightHunter</td><td class="score" id="p10">330</td></tr>
+</table>
+
+</div>
+</div>
+
+<script src="Ranks.js"></script>
+</body>
+</html>
